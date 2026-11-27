@@ -1,18 +1,18 @@
 {
-  "brand": "tunombre.dev",
-  "name": "Tu Nombre",
+  "brand": "jhoanmurillo.dev",
+  "name": "jhoan sebastian murillo rebolledo",
   "available": true,
-  "city": "Tu ciudad",
+  "city": "mosquera, cundinamarca",
   "skills": ["React", "Tailwind", "Git"],
-  "description": "Desarrollador front-end en formación. Me gusta convertir ideas en interfaces claras, rápidas y accesibles, y busco mi primera oportunidad para aportar en un equipo.",
+  "description": "Desarrollador front-end en formacion. Me gusta convertir ideas en interfaces claras, rapidas y accesibles, y busco mi primera oportunidad para aportar en un equipo.",
   "linkedinUrl": "https://www.linkedin.com/in/tu-usuario/",
   "whatsapp": {
-    "number": "573001234567",
+    "number": "573215567190",
     "message": "Hola, vi tu portafolio y quiero contactarte"
   },
   "image": {
     "src": "avatar.png",
-    "alt": "Ilustración del personaje de Tu Nombre, sonriendo de frente",
+    "alt": "Ilustracion de jhoan murillo, mirando  de frente",
     "width": 800,
     "height": 1000
   }
